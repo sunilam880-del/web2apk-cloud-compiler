@@ -4,14 +4,14 @@ plugins {
 }
 
 android {
-    namespace 'com.app.web2apkstudio'
+    namespace 'com.app.truefitphotowardrobe'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.app.web2apkstudio'
+        applicationId 'com.app.truefitphotowardrobe'
         minSdk 24
         targetSdk 34
-        versionCode 7
+        versionCode 8
         versionName '1.0.0'
     }
 
