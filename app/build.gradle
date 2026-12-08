@@ -3,14 +3,14 @@ plugins {
 }
 
 android {
-    namespace 'com.app.airastudio1872'
+    namespace 'com.app.untitled58793'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.app.airastudio1872'
+        applicationId 'com.app.untitled58793'
         minSdk 24
         targetSdk 34
-        versionCode 2
+        versionCode 3
         versionName '1.0.0'
     }
 
